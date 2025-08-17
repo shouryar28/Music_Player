@@ -1,0 +1,129 @@
+# Melody - A Python Music Player 🎵
+
+Melody is a simple and elegant desktop music player application built using Python's Tkinter library. It provides a clean user interface to manage a playlist and play your favorite audio files.
+
+<img width="921" height="464" alt="Screenshot 2025-08-16 115200" src="https://github.com/user-attachments/assets/28e59228-7e87-44d5-bb69-4d7bad0193f8" />
+
+
+-----
+
+## ✨ Features
+
+  * **Clean & Themed UI**: Built with `Tkinter`, `ttk`, and the `ttkthemes` library for a modern look and feel.
+  * **Core Playback Controls**: Play, Pause, Stop, and Rewind your music.
+  * **Volume Control**: Adjust the volume with a smooth slider and a one-click Mute/Unmute button.
+  * **Playlist Management**:
+      * Add multiple audio files (`.mp3`, `.wav`, etc.) to a playlist.
+      * Select any song from the playlist to play.
+      * Remove songs from the playlist.
+  * **Real-time Progress**: Displays the total length of the selected song and the current playback time, updated every second.
+  * **Status Bar**: Provides feedback on the current action (e.g., "Playing music", "Music Paused").
+  * **Robust Background Processing**: Uses Python's `threading` module to handle the time counter, ensuring the UI remains responsive while music is playing.
+
+-----
+
+## 🛠️ Technologies & Libraries Used
+
+This project is built with Python and relies on the following core libraries:
+
+  * **Python 3**: The core programming language.
+  * **Tkinter**: Python's standard GUI (Graphical User Interface) package.
+  * **ttkthemes**: Provides modern, professional themes for Tkinter applications.
+  * **Pygame (mixer)**: Used for loading and controlling audio playback.
+  * **Mutagen**: Used to read metadata from audio files, specifically for getting the song length.
+
+-----
+
+## 🚀 Getting Started
+
+Follow these instructions to get a copy of the project up and running on your local machine.
+
+### Prerequisites
+
+You need to have **Python 3** installed on your system. You can download it from [python.org](https://www.python.org/downloads/).
+
+### Installation & Setup
+
+1.  **Clone the repository:**
+
+    ```bash
+    git clone https://github.com/your-username/melody-music-player.git
+    cd melody-music-player
+    ```
+
+2.  **Create a Virtual Environment (Recommended):**
+    This keeps the project's dependencies isolated from your system's global Python environment.
+
+      * On macOS and Linux:
+        ```bash
+        python3 -m venv venv
+        source venv/bin/activate
+        ```
+      * On Windows:
+        ```bash
+        python -m venv venv
+        .\venv\Scripts\activate
+        ```
+
+3.  **Install the required libraries:**
+    You can install all dependencies using the `requirements.txt` file.
+
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+    If you don't have a `requirements.txt` file, you can create one with the following content or install the packages manually.
+
+    **`requirements.txt`**
+
+    ```
+    pygame
+    mutagen
+    ttkthemes
+    ```
+
+    **Manual Installation**
+
+    ```bash
+    pip install pygame mutagen ttkthemes
+    ```
+
+4.  **Ensure the Project Structure is Correct:**
+    The Python script needs to find the `images` folder. Your project directory should look like this:
+
+    ```
+    melody-music-player/
+    ├── images/
+    │   ├── melody.ico
+    │   ├── mute.png
+    │   ├── pause.png
+    │   ├── play.png
+    │   ├── rewind.png
+    │   ├── stop.png
+    │   └── volume.png
+    ├── main.py         # Your Python script
+    └── README.md
+    ```
+
+    *(Note: Rename your Python script to `main.py` or update the command below.)*
+
+### How to Run
+
+Once the setup is complete, run the application with the following command:
+
+```bash
+python main.py
+```
+
+-----
+
+## 📄 License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+-----
+
+## 🙏 Acknowledgments
+
+  * This project was created by **@UtkarshKumar03**.
+  * Thanks to the developers of the Pygame, Mutagen, and ttkthemes libraries for their fantastic work.
